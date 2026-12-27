@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Economic Development Analytics</title>
+<link rel="stylesheet" href="style.css">
+<header><div><b><i>▥</i> Development Atlas</b><a href="https://github.com/VagifIsma/economic-development-analytics">Source code ↗</a></div></header>
+<main>
+<small id="edition">WORLD DEVELOPMENT INDICATORS</small>
+<h1>Compare economies</h1>
+<p>Explore growth, living standards and inequality across time.</p>
+<div id="controls">
+<label>Indicator<select id="metric"></select></label>
+<label>From<select id="start"></select></label>
+<label>Through<select id="end"></select></label>
+<button id="download">↓ &nbsp; Export CSV</button>
+</div>
+<section id="cards"></section>
+<article>
+<div class="row"><h2 id="heading">Loading data…</h2><span id="period"></span></div>
+<div id="plot"></div>
+<div id="readout" aria-live="polite"></div>
+<input id="cursor" type="range" aria-label="Inspect year">
+<p id="note"></p>
+</article>
+<details><summary>Annual observations</summary><table id="values"></table></details>
+<footer>Source &nbsp; <a id="source">World Bank · WDI ↗</a> &nbsp; / &nbsp; <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> &nbsp; · &nbsp; Filtered and reformatted by Vagif Ismayilov. Gaps indicate missing observations.</footer>
+</main>
+<script type="module" src="app.js"></script>
+</html>

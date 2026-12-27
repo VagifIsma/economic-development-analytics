@@ -1,0 +1,34 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7f2;color:#152f2c;font:16px/1.45 "Segoe UI",sans-serif}
+main,header div{width:min(1100px,92%);margin:auto}
+header{background:#123a33;color:white;margin-bottom:32px}
+header div,.row,#readout{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header div{height:64px}header b{font-size:19px}i{color:#c4ef91;font:26px sans-serif;vertical-align:-2px;margin-right:8px}
+a{color:inherit;text-underline-offset:4px}header a{text-decoration:none;font-size:14px}
+small,label{color:#41695e;font-weight:650;font-size:12px;letter-spacing:1.2px}
+h1{font:normal clamp(38px,5vw,60px)/1.12 Georgia,serif;letter-spacing:-1.6px;margin:6px 0}
+p,footer,#period{color:#526764;margin:4px 0 22px}
+#controls,#cards{display:grid;grid-template-columns:2.6fr 1fr 1fr 1.25fr;align-items:end;gap:15px;margin-bottom:18px}
+select,button{font:500 15px "Segoe UI",sans-serif;border:1px solid #cdd7cf;background:white;color:inherit;padding:9px;border-radius:7px;cursor:pointer;width:100%;height:43px;margin-top:5px}
+button{color:white;background:#154f43;border:0}button:hover{background:#08775f}
+#cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+article,details,.card{background:white;border:1px solid #dfe5dd;border-radius:12px;padding:20px 24px}
+.card{border-top:4px solid var(--ink);padding:10px 18px 14px}
+.card select{border:0;font-weight:650;padding:0;height:28px;margin:0}
+.card strong{color:var(--ink);font:600 30px "Segoe UI",sans-serif;letter-spacing:-1px}
+.card span{color:#586763;font-size:13px;margin-left:10px}
+h2{font-size:20px;margin:0}#period{margin:0;font-size:14px}
+svg{display:block;width:100%;touch-action:pan-y}svg text{font:12px "Segoe UI",sans-serif;fill:#536864}
+#cursor{width:100%;accent-color:#175949;cursor:pointer}
+#readout{font-size:14px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+#note,footer{margin:12px 0 0;font-size:14px}
+details{margin-top:16px;overflow:auto}summary{cursor:pointer;font-weight:600}
+table{width:100%;text-align:right;font-variant-numeric:tabular-nums;border-collapse:collapse}
+th,td{padding:9px;border-bottom:1px solid #dee5dd}
+footer{padding:8px 0 32px}
+@media(max-width:680px){
+#controls{grid-template-columns:1fr 1fr;gap:8px}#controls label:first-child,button{grid-column:span 2}
+#cards{grid-template-columns:1fr;gap:6px}.card{display:flex;align-items:center;padding:8px;border-top:0;border-left:4px solid var(--ink)}
+.card select{flex:1;min-width:0}.card strong{font-size:20px;margin-left:5px}.card span{font-size:11px}
+article,details{padding:12px}h2{font-size:16px}#readout{gap:4px;font-size:12px}header{margin-bottom:20px}header b{font-size:16px}#period{white-space:nowrap}
+}
